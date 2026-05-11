@@ -1,0 +1,42 @@
+[
+  {
+    "id": "q001",
+    "query": "What is Retrieval-Augmented Generation?",
+    "expected_answer": "RAG is a technique that combines retrieval of relevant documents with LLM generation to produce grounded, accurate responses.",
+    "domain": "ai_concepts",
+    "difficulty": "easy",
+    "source_type": "vector_db"
+  },
+  {
+    "id": "q002",
+    "query": "How does hybrid search combine dense and sparse retrieval?",
+    "expected_answer": "Hybrid search merges dense vector search (semantic similarity) with sparse BM25 keyword search, typically using Reciprocal Rank Fusion to combine results.",
+    "domain": "search",
+    "difficulty": "medium",
+    "source_type": "vector_db"
+  },
+  {
+    "id": "q003",
+    "query": "What are the benefits of semantic caching in RAG systems?",
+    "expected_answer": "Semantic caching reduces latency and cost by returning cached responses for semantically similar queries without invoking the full pipeline.",
+    "domain": "systems",
+    "difficulty": "medium",
+    "source_type": "vector_db"
+  },
+  {
+    "id": "q004",
+    "query": "Explain query decomposition in multi-step RAG",
+    "expected_answer": "Query decomposition breaks complex queries into atomic sub-questions, resolves each independently, then merges results for a comprehensive answer.",
+    "domain": "ai_agents",
+    "difficulty": "hard",
+    "source_type": "vector_db"
+  },
+  {
+    "id": "q005",
+    "query": "What is HyDE and how does it improve retrieval?",
+    "expected_answer": "HyDE (Hypothetical Document Embedding) generates a hypothetical answer to the query, embeds it, and uses that embedding for retrieval — improving semantic matching for complex questions.",
+    "domain": "search",
+    "difficulty": "hard",
+    "source_type": "vector_db"
+  }
+]
